@@ -1,0 +1,103 @@
+.header {
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Đẩy 3 cụm ra 2 đầu và giữa */
+  padding: 0 20px;
+}
+
+/* Logo */
+.logo img {
+  height: 50px;
+}
+
+/* Menu điều hướng */
+.nav-menu {
+  display: flex;
+  gap: 30px; /* Khoảng cách giữa các chữ */
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #b08d57; /* Màu vàng đồng thương hiệu */
+}
+
+/* Cụm hành động */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Thanh tìm kiếm tinh tế hơn */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #f2f2f2;
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+
+.search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  width: 120px; /* Độ dài vừa phải */
+  transition: width 0.4s;
+}
+
+.search-box input:focus {
+  width: 180px; /* Giãn ra khi click vào */
+}
+
+.icon-search {
+  color: #888;
+  font-size: 20px !important;
+}
+
+/* Icon icons */
+.action-icons {
+  display: flex;
+  gap: 15px;
+  color: #333;
+}
+
+.action-icons a {
+  color: inherit;
+  display: flex;
+  align-items: center;
+}
+
+.cart-icon {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #b08d57;
+  color: #fff;
+  font-size: 10px;
+  padding: 2px 5px;
+  border-radius: 50%;
+}
